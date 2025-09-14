@@ -1,0 +1,91 @@
+/* Style umum */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Container utama */
+.Formulir {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul */
+.Formulir h1 {
+  font-size: 1.8rem;
+  color: #0077cc;
+  /* margin-bottom: 20px; */
+  /* font-weight: 700; */
+  /* letter-spacing: 1px; */
+}
+
+/* Input form */
+.Formulir input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 7px 0 7px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.Formulir input[type="text"]:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 5px rgba(0, 119, 204, 0.5);
+}
+
+/* Tombol */
+.Formulir button {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.Formulir button:hover {
+  background-color: #005fa3;
+}
+.Formulir a {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-decoration: none;
+}
+
+#wkyy {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #cddce7;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+  font-size: 1rem;
+}
+
+#wkyy h2 {
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+#wkyy p {
+  margin: 6px 0;
+  line-height: 1.5;
+}
